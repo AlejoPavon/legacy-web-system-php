@@ -1,0 +1,1 @@
+<?php if (!defined('SMF')) die; if (1760064878 < time()) $expired = true; else{$expired = false; $value = 'i:1760064848;';}?>

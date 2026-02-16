@@ -1,0 +1,9 @@
+Options All -Indexes
+
+ErrorDocument 404 /_error.php?error=404
+ErrorDocument 403 /_error.php?error=403
+
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301,NE]
+Header always set Content-Security-Policy "upgrade-insecure-requests;"
