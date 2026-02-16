@@ -55,9 +55,9 @@ As a 3rd-year Systems Engineering student, I can now identify key areas of evolu
 
 | System Dashboard | Store Inventory | Forum Integration |
 | :---: | :---: | :---: |
-| <img src="screenshots/capture-1.png" width="250"> | <img src="screenshots/capture-2.png" width="250"> | <img src="screenshots/capture-3.png" width="250"> |
+| <img src="screenshots/capture-1.PNG" width="250"> | <img src="screenshots/capture-2.PNG" width="250"> | <img src="screenshots/capture-3.PNG" width="250"> |
 | **Profile & Stats** | **Giveaways** | **Paypal API** |
-| <img src="screenshots/capture-4.png" width="250"> | <img src="screenshots/capture-5.png" width="250"> | <img src="screenshots/capture-6.png" width="250"> |
+| <img src="screenshots/capture-4.PNG" width="250"> | <img src="screenshots/capture-5.PNG" width="250"> | <img src="screenshots/capture-6.PNG" width="250"> |
 
 ---
 
